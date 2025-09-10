@@ -1,0 +1,43 @@
+body {
+    background: lightsteelblue;
+}
+span {
+    font-size: x-large;
+}
+.list-conteiner {
+    display: inline-block;
+    border-style: solid;
+    border-width: 2px;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+.list-conteiner>h2 {
+    text-align: center;
+}
+.photo1>img {
+    float: right;
+    width: 500px;
+    padding-right: 250px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.obinfa {
+    padding-left: 170px;
+}
+.zagalovok {
+    padding-bottom: 25px;
+    padding-top: 50px;
+}
+h2 {
+    text-align: center;
+    font-size: xx-large;
+}
+.dost {
+    font-size: x-large;
+    padding-left: 80px;
+    padding-right: 70px;
+}
+img {
+    max-width: 500px;
+    max-height: 500px;
+}
